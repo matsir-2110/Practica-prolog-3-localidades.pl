@@ -1,0 +1,1 @@
+# Practica-prolog-3-localidades.pl
